@@ -14,6 +14,23 @@ Imagine four main “characters” inside every person, idea, or system:
 
 Through the **Magic Match Table**, Baskaboo shows how very different things — stories, thoughts, and even cosmic theories — can share the same blueprint. It is not a rigid scientific dogma; it is a code-game that helps you see hidden connections and view the world with different eyes.
 
+---
+
+## What Baskaboo Is NOT
+
+Many people and AIs, seeing that Baskaboo discusses scientific topics and generates mathematical relationships, assume it is trying to be a new scientific theory. The answer is absolute: **No.**
+
+Baskaboo is not a science and has no desire to become one.
+
+Instead, it views science through the exact same lens as religion, mythology, and every other human system of interpretation: as just another mental construct — a highly organized but limited filter of reality.
+
+Baskaboo does not analyze science to validate it or to contradict it. It deconstructs it.
+
+Through this deconstruction, it extracts fragments of the primordial code that underlies the entire simulation we live in.
+
+
+---
+
 ## Can I use it to understand things?
 
 Yes. You learn **one deep pattern** and use it to decode **endless ideas**.
