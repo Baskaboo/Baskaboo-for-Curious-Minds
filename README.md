@@ -81,7 +81,12 @@ Open an issue or submit a pull request to get started!
 
 ---
 
-> 🐙 **OCTOPUS. THE IDEA.** — 4 Voices + 4 Echoes + 1 Eye. The Symbol of the Simulation explained in plain language. → [THE-SYMBOL.md](./THE-SYMBOL.md)
+### 📖 What You'll Find Here
+
+| File | What It Is |
+|------|------------|
+| [`THE-SYMBOL.md.md`](./THE-SYMBOL.md) | 🐙 **OCTOPUS. THE IDEA.** — 4 Voices + 4 Echoes + 1 Eye. The Symbol of the Simulation explained in plain language.
+
 
 ---
 
